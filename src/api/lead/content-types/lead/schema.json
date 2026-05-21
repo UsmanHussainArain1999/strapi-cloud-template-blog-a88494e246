@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "leads",
+  "info": {
+    "singularName": "lead",
+    "pluralName": "leads",
+    "displayName": "Lead",
+    "description": "Lead generation form submissions with TCPA consent records"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "firstName": {
+      "type": "string",
+      "required": true
+    },
+    "lastName": {
+      "type": "string",
+      "required": true
+    },
+    "phone": {
+      "type": "string",
+      "required": true
+    },
+    "email": {
+      "type": "email",
+      "required": true
+    },
+    "zip": {
+      "type": "string",
+      "required": true,
+      "maxLength": 10
+    },
+    "consentGiven": {
+      "type": "boolean",
+      "required": true,
+      "default": false
+    },
+    "consentText": {
+      "type": "text"
+    },
+    "ipAddress": {
+      "type": "string",
+      "private": true
+    },
+    "sourceUrl": {
+      "type": "text"
+    }
+  }
+}
